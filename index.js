@@ -5,7 +5,7 @@ const PORT = 4000;
 app.get("/", (req, res) => {
   res.json({
     nombre: "Deyferliz Oxlaj",
-    cancion_favorita: "Trapstorno - Redimi2"
+    album_favorito: "Tu Álbum Favorito"
   });
 });
 
